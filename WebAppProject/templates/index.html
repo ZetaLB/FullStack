@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Gifts Bought For Zeta Database</title>
+</head>
+<body style="background-color: rgb(246, 211, 234);">
+  <style>
+  .my-div {
+    width: 400px;
+    background-color: rgb(255, 255, 255);
+    overflow: auto;
+  }
+</style>
+
+  <h2>Add an Order</h2>
+  <form id="add-form">
+    <label>
+      Name:
+      <input name="name" placeholder="John Doe">
+    </label>
+     <label>
+      Product:
+      <select id="myDropdownAdd">
+      <option name ="item" value="">Select an option</option>
+    </select>
+     </label>
+     <label>
+      Quantity:
+      <input name="quantity" type="number" placeholder="2">
+    </label>
+    <label>
+      Price:
+      <input name="price" type="float" placeholder="99.99">
+    </label>
+    <button type="submit">Add</button>
+  </form>
+
+  <h2>Look Up Order</h2>
+  <form id="search-form">
+    <label>
+      ID Number of Order to Look Up:
+      <input name="id" type="number" placeholder="999">
+    </label>
+    <button type="submit">Search</button>
+    <br>
+    <div id="search-message"></div>
+  </form>
+
+  <div id="found-list" class="my-div" style="margin-top: 20px"></div>
+
+  <form id="search-form-item" style="margin-top: 20px">
+    <label>
+      Product Orders to Look Up:
+      <select id="myDropdown">
+      <option name ="item" value="">Select an option</option>
+    </select>
+    </label>
+    <button type="submit">Search</button>
+  </form>
+
+  <div id="found-list-product" class="my-div" style="margin-top: 20px; height: 200px; border: 4px solid rgb(232, 21, 119);"></div>
+
+  <h2>Delete Order</h2>
+  <form id="delete-form">
+    <label>
+      ID Number of Order to Delete:
+      <input name="id" type="number" placeholder="999">
+    </label>
+    <button type="submit">Delete</button>
+    <br>
+    <div id="delete-message"></div>
+  </form>
+
+  <h2>Update Order</h2>
+<form id="update-form">
+  <label>
+    ID Number of Order to Update:
+  </label>
+  <input id="edit-id" type="number" placeholder="999">
+  <button type="submit">Fetch</button>
+  <br>
+  <div id="update-message"></div>
+</form>
+
+<div id="edit-order" style="display:none; margin-top:20px;">
+  <h3>Editing Order ID <span id="edit-current-id"></span></h3>
+  <form id="edit-form">
+    <label>
+      Name:
+      <input id="edit-name" placeholder="Name">
+    </label>
+    <label>
+      Product:
+      <select id="myDropdownEdit">
+      <option name ="item" value="">Select an option</option>
+    </select>
+    </label>
+    <label>
+      Quantity:
+      <input id="edit-quantity" type="number" placeholder="Quantity">
+    </label>
+    <label>
+      Price:
+      <input id="edit-price" type="float" placeholder="Price">
+    </label>
+    <button type="submit">Update</button>
+  </form>
+
+  <div id="edit-message"></div>
+</div>
+
+<h1>Orders</h1>
+<div id="order-list" class="my-div" style="height: 200px; border: 4px solid rgb(232, 21, 119);"></div>
+
+  <script src="{{ url_for('static', filename='UserCode.js') }}"></script>
+</body>
+</html>
