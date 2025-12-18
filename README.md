@@ -1,0 +1,1 @@
+Designed and built a full-stack order management web application using Flask (Python), SQLite, JavaScript, HTML, and JSON. Implemented complete CRUD operations (create, read, update, delete) for orders, including dynamic lookup by product name or order ID. Integrated backend APIs with a relational database and connected them to a responsive frontend interface.
